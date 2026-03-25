@@ -1,0 +1,43 @@
+{
+  "timestamp": "2026-03-19T19:22:15.142223",
+  "api_base": "http://localhost:8000",
+  "test_case_length": 702,
+  "results": {
+    "health": {
+      "endpoint": "/health",
+      "method": "GET",
+      "runs": 5,
+      "min_ms": 2584.35,
+      "max_ms": 19647.32,
+      "mean_ms": 7587.18,
+      "median_ms": 2821.64
+    },
+    "predict": {
+      "endpoint": "/predict",
+      "method": "POST",
+      "runs": 3,
+      "min_ms": 13096.75,
+      "max_ms": 21424.8,
+      "mean_ms": 15977.21,
+      "median_ms": 13410.06
+    },
+    "similar": {
+      "endpoint": "/similar_cases",
+      "method": "POST",
+      "runs": 3,
+      "min_ms": 2751.65,
+      "max_ms": 2933.4,
+      "mean_ms": 2844.97,
+      "median_ms": 2849.86
+    },
+    "metrics": {
+      "endpoint": "/metrics",
+      "method": "GET",
+      "runs": 1,
+      "min_ms": 2677.21,
+      "max_ms": 2677.21,
+      "mean_ms": 2677.21,
+      "median_ms": 2677.21
+    }
+  }
+}
